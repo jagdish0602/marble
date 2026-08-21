@@ -1,0 +1,640 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marble | Marblegra Night</title>
+    <meta name="description" content="Marblegra Night offers premium natural stone and marble for extraordinary spaces. Discover timeless marble architecture.">
+    <meta name="keywords" content="marble, natural stone, premium marble, architecture, flooring, interior design">
+    <meta name="author" content="Marblegra Night">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="marble-page bg-navy">
+    <!-- Header -->
+    <header class="header relative z-50">
+        <div class="logo text-beige"><img src="assets/white-rc-logo.png" alt="Marblegra Night Logo" class="header-logo-img"></div>
+                <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="collections.html">COLLECTIONS</a></li>
+            <li><a href="marble.html" class="active">MARBLE</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="projects.html">PROJECTS</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+    </nav>
+        <a href="#" class="btn-get-started">GET STARTED <span class="arrow">&rarr;</span></a>
+    </header>
+
+    <!-- Custom Cursor Magnifier -->
+    <div class="cursor-magnifier"></div>
+
+    <main class="marble-main">
+        <!-- 1. MARBLE HERO SECTION -->
+        <section class="marble-hero relative w-full h-screen flex items-center overflow-hidden bg-navy">
+            <!-- Left Content -->
+            <div class="container relative z-10 w-1/2">
+                <div class="hero-content">
+                    <div class="eyebrow-wrapper">
+                        <div class="eyebrow-line bg-gold"></div>
+                        <span class="eyebrow text-gold uppercase tracking-widest text-sm font-semibold">THE ART OF NATURAL STONE</span>
+                    </div>
+                    <h1 class="main-heading text-beige font-heading text-6xl mt-4 mb-6 leading-tight hero-text-reveal">
+                        MARBLE,<br>SCULPTED BY NATURE.
+                    </h1>
+                    <p class="description text-beige text-lg opacity-80 mb-8 max-w-md hero-fade">
+                        Discover timeless marble surfaces shaped by nature and refined through exceptional craftsmanship.
+                    </p>
+                    <div class="cta-group hero-fade">
+                        <a href="#" class="btn-gold-solid">EXPLORE MARBLE</a>
+                        <a href="#" class="btn-transparent-gold">VIEW COLLECTIONS</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Huge Slab Image -->
+            <div class="hero-slab-wrap">
+                <div class="hero-slab-clip">
+                    <img src="assets/main.png" alt="Premium Marble Slab" class="hero-slab-img">
+                </div>
+                <div class="hero-reveal-line"></div>
+            </div>
+        </section>
+
+        <!-- 2. MARBLE CATEGORIES -->
+        <section class="marble-categories bg-beige py-6 relative z-20 border-b border-navy/10">
+            <div class="container relative">
+                <ul class="category-nav flex justify-center gap-8 uppercase font-body text-xs font-semibold tracking-widest text-navy relative">
+                    <li class="cat-item active" data-filter="all">ALL</li>
+                    <li class="cat-item" data-filter="black">BLACK MARBLE</li>
+                    <li class="cat-item" data-filter="white">WHITE MARBLE</li>
+                    <li class="cat-item" data-filter="grey">GREY MARBLE</li>
+                    <li class="cat-item" data-filter="green">GREEN MARBLE</li>
+                    <li class="cat-item" data-filter="onyx">ONYX</li>
+                    <li class="cat-item" data-filter="premium">PREMIUM</li>
+                </ul>
+                <div class="cat-underline"></div>
+            </div>
+        </section>
+
+        <!-- 3. MARBLE COLLECTION SHOWCASE -->
+        <section class="marble-showcase bg-beige py-24 relative overflow-hidden">
+            <div class="container showcase-grid asymmetric-grid">
+                <!-- Card 1 (Large Feature) -->
+                <div class="marble-card card-large magnify-target" data-category="black">
+                    <div class="card-img-wrap">
+                        <img src="assets/dark.png" alt="Midnight Black">
+                        <div class="vein-hover-line"></div>
+                    </div>
+                    <div class="card-info bg-navy">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="card-number text-gold">01</span>
+                            <span class="card-origin text-beige opacity-60 text-xs tracking-widest">ITALY</span>
+                        </div>
+                        <h3 class="card-title text-beige font-heading text-3xl mb-2 uppercase tracking-wide">Midnight Black</h3>
+                        <p class="card-desc text-beige opacity-70 text-sm mb-4">Deep, rich black canvas intertwined with striking white and gold veins.</p>
+                        <div class="card-meta flex justify-between items-end">
+                            <span class="card-finish text-beige text-xs opacity-60">POLISHED FINISH</span>
+                            <a href="#" class="card-cta text-gold text-xs uppercase tracking-widest font-semibold flex items-center gap-2">EXPLORE MARBLE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-border-glow"></div>
+                    </div>
+                </div>
+
+                <!-- Card 2 (Medium) -->
+                <div class="marble-card card-medium magnify-target" data-category="white">
+                    <div class="card-img-wrap">
+                        <img src="assets/light.png" alt="Carrara White">
+                        <div class="vein-hover-line"></div>
+                    </div>
+                    <div class="card-info bg-beige">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="card-number text-gold">02</span>
+                            <span class="card-origin text-navy opacity-60 text-xs tracking-widest">ITALY</span>
+                        </div>
+                        <h3 class="card-title text-navy font-heading text-2xl mb-2 uppercase tracking-wide">Carrara White</h3>
+                        <p class="card-desc text-navy opacity-70 text-sm mb-4">The absolute classic white marble with subtle grey feathery veins.</p>
+                        <div class="card-meta flex justify-between items-end">
+                            <span class="card-finish text-navy text-xs opacity-60">HONED FINISH</span>
+                            <a href="#" class="card-cta text-navy text-xs uppercase tracking-widest font-semibold flex items-center gap-2">EXPLORE MARBLE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-border-glow"></div>
+                    </div>
+                </div>
+
+                <!-- Card 3 (Medium) -->
+                <div class="marble-card card-medium magnify-target" data-category="premium">
+                    <div class="card-img-wrap">
+                        <img src="assets/accent1.png" alt="Imperial Gold">
+                        <div class="vein-hover-line"></div>
+                    </div>
+                    <div class="card-info bg-beige">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="card-number text-gold">03</span>
+                            <span class="card-origin text-navy opacity-60 text-xs tracking-widest">SPAIN</span>
+                        </div>
+                        <h3 class="card-title text-navy font-heading text-2xl mb-2 uppercase tracking-wide">Imperial Gold</h3>
+                        <p class="card-desc text-navy opacity-70 text-sm mb-4">A magnificent warm stone with powerful golden crystalline structure.</p>
+                        <div class="card-meta flex justify-between items-end">
+                            <span class="card-finish text-navy text-xs opacity-60">POLISHED FINISH</span>
+                            <a href="#" class="card-cta text-navy text-xs uppercase tracking-widest font-semibold flex items-center gap-2">EXPLORE MARBLE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-border-glow"></div>
+                    </div>
+                </div>
+
+                <!-- Card 4 (Wide) -->
+                <div class="marble-card card-wide magnify-target" data-category="grey">
+                    <div class="card-img-wrap">
+                        <img src="assets/accent2.png" alt="Silver Mist">
+                        <div class="vein-hover-line"></div>
+                    </div>
+                    <div class="card-info bg-navy">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="card-number text-gold">04</span>
+                            <span class="card-origin text-beige opacity-60 text-xs tracking-widest">TURKEY</span>
+                        </div>
+                        <h3 class="card-title text-beige font-heading text-3xl mb-2 uppercase tracking-wide">Silver Mist</h3>
+                        <p class="card-desc text-beige opacity-70 text-sm mb-4">Elegant varying tones of silver and smoke grey creating a soft cloudy effect.</p>
+                        <div class="card-meta flex justify-between items-end">
+                            <span class="card-finish text-beige text-xs opacity-60">LEATHERED FINISH</span>
+                            <a href="#" class="card-cta text-gold text-xs uppercase tracking-widest font-semibold flex items-center gap-2">EXPLORE MARBLE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-border-glow"></div>
+                    </div>
+                </div>
+
+                <!-- Card 5 (Small) -->
+                <div class="marble-card card-small magnify-target" data-category="green">
+                    <div class="card-img-wrap">
+                        <img src="assets/accent3.png" alt="Royal Emerald">
+                        <div class="vein-hover-line"></div>
+                    </div>
+                    <div class="card-info bg-beige">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="card-number text-gold">05</span>
+                        </div>
+                        <h3 class="card-title text-navy font-heading text-xl mb-1 uppercase tracking-wide">Royal Emerald</h3>
+                        <p class="card-desc text-navy opacity-70 text-xs mb-3">Vibrant natural green.</p>
+                        <div class="card-meta flex justify-between items-end">
+                            <a href="#" class="card-cta text-navy text-xs uppercase tracking-widest font-semibold flex items-center gap-2">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-border-glow"></div>
+                    </div>
+                </div>
+
+                <!-- Card 6 (Small) -->
+                <div class="marble-card card-small magnify-target" data-category="onyx">
+                    <div class="card-img-wrap">
+                        <img src="assets/accent4.png" alt="Onyx Noir">
+                        <div class="vein-hover-line"></div>
+                    </div>
+                    <div class="card-info bg-navy">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="card-number text-gold">06</span>
+                        </div>
+                        <h3 class="card-title text-beige font-heading text-xl mb-1 uppercase tracking-wide">Onyx Noir</h3>
+                        <p class="card-desc text-beige opacity-70 text-xs mb-3">Translucent dark masterpiece.</p>
+                        <div class="card-meta flex justify-between items-end">
+                            <a href="#" class="card-cta text-gold text-xs uppercase tracking-widest font-semibold flex items-center gap-2">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-border-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. MARBLE DETAIL SECTION -->
+        <section class="marble-detail bg-navy">
+            <div class="detail-left stone-cut-container">
+                <!-- 3 vertical slices for stone cut animation -->
+                <div class="stone-slice slice-1" style="background-image: url('assets/main.png');"></div>
+                <div class="stone-slice slice-2" style="background-image: url('assets/main.png');"></div>
+                <div class="stone-slice slice-3" style="background-image: url('assets/main.png');"></div>
+            </div>
+            <div class="detail-right">
+                <div class="detail-content scroll-fade-up">
+                    <span class="eyebrow text-gold block mb-4">THE NATURAL SIGNATURE</span>
+                    <h2 class="text-beige font-heading mb-6 detail-title">Every Surface<br>Tells a Story.</h2>
+                    <p class="text-beige detail-desc mb-8">
+                        Our marble slabs are carefully selected for their natural veining, unique patterns, and distinct stone character. Expert craftsmanship refines these surfaces for the most demanding architectural applications.
+                    </p>
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <span class="spec-label text-gold block mb-1">ORIGIN</span>
+                            <span class="spec-value text-beige">Tuscany, Italy</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label text-gold block mb-1">FINISH</span>
+                            <span class="spec-value text-beige">Polished / Honed</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label text-gold block mb-1">THICKNESS</span>
+                            <span class="spec-value text-beige">20mm / 30mm</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label text-gold block mb-1">APPLICATION</span>
+                            <span class="spec-value text-beige">Interior & Exterior</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn-transparent-gold detail-btn mt-10">DISCOVER THE DETAILS <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MARBLE VEIN INTERACTIVE SECTION -->
+        <section class="marble-interactive bg-navy py-24 relative overflow-hidden">
+            <div class="container relative z-10 text-center mb-16">
+                <h2 class="text-beige font-heading text-4xl scroll-fade-up">EVERY VEIN IS UNIQUE.</h2>
+            </div>
+            <div class="interactive-map relative w-full max-w-6xl mx-auto h-[600px] scroll-fade-scale">
+                <img src="assets/dark.png" alt="Close up marble" class="w-full h-full object-cover">
+                
+                <!-- Hotspot 1 -->
+                <div class="hotspot" style="top: 30%; left: 25%;">
+                    <div class="hotspot-pulse"></div>
+                    <div class="hotspot-dot"></div>
+                    <div class="hotspot-tooltip">
+                        <div class="tooltip-line"></div>
+                        <div class="tooltip-content bg-navy border border-gold/30">
+                            <h4 class="text-gold text-sm tracking-widest mb-1 uppercase">NATURAL VEIN</h4>
+                            <p class="text-beige text-xs opacity-80">Each pattern is naturally formed.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotspot 2 -->
+                <div class="hotspot" style="top: 60%; left: 65%;">
+                    <div class="hotspot-pulse"></div>
+                    <div class="hotspot-dot"></div>
+                    <div class="hotspot-tooltip tooltip-right">
+                        <div class="tooltip-line"></div>
+                        <div class="tooltip-content bg-navy border border-gold/30">
+                            <h4 class="text-gold text-sm tracking-widest mb-1 uppercase">STONE CHARACTER</h4>
+                            <p class="text-beige text-xs opacity-80">No two slabs are identical.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotspot 3 -->
+                <div class="hotspot" style="top: 20%; left: 80%;">
+                    <div class="hotspot-pulse"></div>
+                    <div class="hotspot-dot"></div>
+                    <div class="hotspot-tooltip tooltip-right">
+                        <div class="tooltip-line"></div>
+                        <div class="tooltip-content bg-navy border border-gold/30">
+                            <h4 class="text-gold text-sm tracking-widest mb-1 uppercase">CRAFTED FINISH</h4>
+                            <p class="text-beige text-xs opacity-80">Refined for architectural applications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. MARBLE COMPARISON SECTION -->
+        <section class="marble-comparison bg-beige py-24 relative overflow-hidden">
+            <div class="container comp-flex relative">
+                <div class="comp-table z-10">
+                    <div class="comp-header">
+                        <div class="c-col w-30">MARBLE</div>
+                        <div class="c-col w-20">COLOR</div>
+                        <div class="c-col w-20">ORIGIN</div>
+                        <div class="c-col w-15">FINISH</div>
+                        <div class="c-col w-15 txt-right">BEST FOR</div>
+                    </div>
+                    
+                    <div class="comp-row" data-img="assets/dark.png">
+                        <div class="comp-bg"></div>
+                        <div class="c-col w-30 font-heading text-2xl uppercase">Midnight Black</div>
+                        <div class="c-col w-20 text-sm opacity-80">Deep Black</div>
+                        <div class="c-col w-20 text-sm opacity-80">Italy</div>
+                        <div class="c-col w-15 text-sm opacity-80">Polished</div>
+                        <div class="c-col w-15 txt-right text-sm opacity-80">Interiors</div>
+                        <div class="comp-line"></div>
+                    </div>
+                    
+                    <div class="comp-row" data-img="assets/light.png">
+                        <div class="comp-bg"></div>
+                        <div class="c-col w-30 font-heading text-2xl uppercase">Carrara White</div>
+                        <div class="c-col w-20 text-sm opacity-80">Soft White</div>
+                        <div class="c-col w-20 text-sm opacity-80">Italy</div>
+                        <div class="c-col w-15 text-sm opacity-80">Honed</div>
+                        <div class="c-col w-15 txt-right text-sm opacity-80">Bathrooms</div>
+                        <div class="comp-line"></div>
+                    </div>
+                    
+                    <div class="comp-row" data-img="assets/accent1.png">
+                        <div class="comp-bg"></div>
+                        <div class="c-col w-30 font-heading text-2xl uppercase">Imperial Gold</div>
+                        <div class="c-col w-20 text-sm opacity-80">Gold/Yellow</div>
+                        <div class="c-col w-20 text-sm opacity-80">Spain</div>
+                        <div class="c-col w-15 text-sm opacity-80">Polished</div>
+                        <div class="c-col w-15 txt-right text-sm opacity-80">Flooring</div>
+                        <div class="comp-line"></div>
+                    </div>
+                    
+                    <div class="comp-row" data-img="assets/accent2.png">
+                        <div class="comp-bg"></div>
+                        <div class="c-col w-30 font-heading text-2xl uppercase">Silver Mist</div>
+                        <div class="c-col w-20 text-sm opacity-80">Cloudy Grey</div>
+                        <div class="c-col w-20 text-sm opacity-80">Turkey</div>
+                        <div class="c-col w-15 text-sm opacity-80">Leathered</div>
+                        <div class="c-col w-15 txt-right text-sm opacity-80">Exteriors</div>
+                        <div class="comp-line"></div>
+                    </div>
+                    
+                </div>
+                <!-- Dynamic Image Preview -->
+                <div class="comp-preview scroll-fade-left">
+                    <img src="assets/dark.png" alt="Marble Preview" class="comp-preview-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. FULL-WIDTH MARBLE CTA -->
+        <section class="marble-cta relative py-40 overflow-hidden flex items-center justify-center text-center">
+            <div class="cta-bg-marble"></div>
+            <div class="container relative z-10 scroll-fade-up">
+                <h2 class="text-beige font-heading text-6xl mb-6">BRING NATURE<br>INTO YOUR SPACE.</h2>
+                <p class="text-beige opacity-80 max-w-lg mx-auto mb-10 text-lg">
+                    Explore marble surfaces created for timeless interiors and architectural expression.
+                </p>
+                <a href="#" class="btn-gold-solid inline-flex">EXPLORE ALL MARBLE <i class="fa-solid fa-arrow-right ml-3"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-navy relative overflow-hidden">
+        <div class="footer-bg-image" style="background-image: url('assets/accent4.png'); opacity: 0.05;"></div>
+        <div class="container relative z-10">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <span class="logo text-beige"><img src="assets/white-rc-logo.png" alt="Marblegra Night Logo" class="footer-logo-img"></span>
+                </div>
+                <div class="footer-subscribe">
+                    <input type="email" placeholder="Your Email Address" class="subscribe-input">
+                    <button class="subscribe-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+                        <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">Office Address</h4>
+                    <p class="footer-desc">2nd Floor, Maruti Complex,<br>Abu Road, Rajasthan 307026, India</p>
+                    <a href="tel:+919676659153" class="footer-contact" style="display:block; margin-top:10px;">&#128222; +91 96766-59153</a>
+                    <a href="tel:+919057071463" class="footer-contact" style="display:block;">&#128222; +91 90570-71463</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="marble.html">Marble</a></li>
+                        <li><a href="services.html">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">More Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p class="footer-desc"><a href="mailto:info@redescreation.in" style="color:inherit;">info@redescreation.in</a></p>
+                    <p class="footer-desc"><a href="mailto:redescreation@gmail.com" style="color:inherit;">redescreation@gmail.com</a></p>
+                    <p class="footer-desc mt-2"><b>Mon - Fri:</b> 9:00 AM - 6:00 PM</p>
+                    <p class="footer-desc"><b>Sat:</b> 10:00 AM - 2:00 PM</p>
+                    <p class="footer-desc"><b>Sun:</b> Closed</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom relative z-10">
+            <p>&copy; 2025 Redes Creation. All rights reserved by <a href="https://redescreation.in/" style="color:inherit; text-decoration:underline;">Redes Creation</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Scroll Animations & Stone Cut
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            document.querySelectorAll('.scroll-fade-up, .scroll-fade-left, .scroll-fade-right, .scroll-fade-scale, .marble-card').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Stone Cut Animation Trigger
+            const cutObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.classList.add('cut-visible');
+                    }
+                });
+            }, { threshold: 0.4 });
+            const stoneContainer = document.querySelector('.stone-cut-container');
+            if(stoneContainer) cutObserver.observe(stoneContainer);
+
+            // 2. Initial Marble Reveal (Hero)
+            setTimeout(() => {
+                const clip = document.querySelector('.hero-slab-clip');
+                const line = document.querySelector('.hero-reveal-line');
+                if(clip) clip.classList.add('revealed');
+                if(line) line.classList.add('revealed');
+                
+                document.querySelectorAll('.hero-text-reveal').forEach((el) => {
+                    const words = el.innerHTML.split('<br>');
+                    el.innerHTML = '';
+                    words.forEach((w, i) => {
+                        const span = document.createElement('span');
+                        span.innerHTML = w + (i < words.length - 1 ? '<br>' : '');
+                        span.style.transitionDelay = `${0.6 + i * 0.2}s`;
+                        el.appendChild(span);
+                        setTimeout(()=>span.classList.add('revealed'), 50);
+                    });
+                    el.classList.add('revealed');
+                });
+                
+                document.querySelectorAll('.hero-fade').forEach(el => el.classList.add('revealed'));
+            }, 300);
+
+            // 3. Category Logic
+            const catNav = document.querySelector('.category-nav');
+            const catItems = document.querySelectorAll('.cat-item');
+            const catUnderline = document.querySelector('.cat-underline');
+            const marbleCards = document.querySelectorAll('.marble-card');
+            
+            if(catItems.length > 0 && catNav) {
+                const activeItem = document.querySelector('.cat-item.active');
+                if(activeItem) updateUnderline(activeItem);
+
+                function updateUnderline(item) {
+                    const rect = item.getBoundingClientRect();
+                    const navRect = catNav.getBoundingClientRect();
+                    catUnderline.style.width = `${rect.width}px`;
+                    catUnderline.style.transform = `translateX(${rect.left - navRect.left}px)`;
+                }
+
+                catItems.forEach(item => {
+                    item.addEventListener('mouseenter', (e) => {
+                        updateUnderline(e.target);
+                    });
+                    item.addEventListener('mouseleave', () => {
+                        const active = document.querySelector('.cat-item.active');
+                        if(active) updateUnderline(active);
+                    });
+                    
+                    item.addEventListener('click', (e) => {
+                        catItems.forEach(i => i.classList.remove('active'));
+                        e.target.classList.add('active');
+                        updateUnderline(e.target);
+                        
+                        const filter = e.target.getAttribute('data-filter');
+                        
+                        // Staggered fade logic
+                        marbleCards.forEach(card => {
+                            card.classList.remove('card-enter');
+                            card.classList.add('card-leave');
+                        });
+                        
+                        setTimeout(() => {
+                            let visibleCount = 0;
+                            marbleCards.forEach((card) => {
+                                if(filter === 'all' || card.getAttribute('data-category') === filter) {
+                                    card.style.display = 'flex';
+                                    setTimeout(() => {
+                                        card.classList.remove('card-leave');
+                                        card.classList.add('card-enter');
+                                    }, 50 * visibleCount); 
+                                    visibleCount++;
+                                } else {
+                                    card.style.display = 'none';
+                                }
+                            });
+                        }, 400); // wait for leave transition
+                    });
+                });
+            }
+
+            // 4. Cursor Magnifier
+            const magnifier = document.querySelector('.cursor-magnifier');
+            const magnifyTargets = document.querySelectorAll('.magnify-target .card-img-wrap');
+            
+            let isMobile = window.innerWidth <= 768;
+            window.addEventListener('resize', () => isMobile = window.innerWidth <= 768);
+
+            let mouseX = 0, mouseY = 0;
+            let magX = window.innerWidth/2, magY = window.innerHeight/2;
+            let targetImgUrl = '';
+            let targetImgRect = null;
+            let isMagnifying = false;
+
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+            });
+
+            function animateMagnifier() {
+                if(!isMobile && isMagnifying && magnifier) {
+                    magX += (mouseX - magX) * 0.2;
+                    magY += (mouseY - magY) * 0.2;
+                    
+                    magnifier.style.left = magX + 'px';
+                    magnifier.style.top = magY + 'px';
+                    
+                    if(targetImgRect) {
+                        // Calculate background position relative to image
+                        const rx = (mouseX - targetImgRect.left) / targetImgRect.width;
+                        const ry = (mouseY - targetImgRect.top) / targetImgRect.height;
+                        magnifier.style.backgroundPosition = `${rx * 100}% ${ry * 100}%`;
+                    }
+                }
+                requestAnimationFrame(animateMagnifier);
+            }
+            if(magnifier) animateMagnifier();
+
+            magnifyTargets.forEach(wrap => {
+                const img = wrap.querySelector('img');
+                wrap.addEventListener('mouseenter', () => {
+                    if(isMobile) return;
+                    isMagnifying = true;
+                    magnifier.classList.add('active');
+                    targetImgUrl = img.src;
+                    magnifier.style.backgroundImage = `url('${targetImgUrl}')`;
+                    targetImgRect = wrap.getBoundingClientRect(); // use wrap rect
+                });
+                wrap.addEventListener('mouseleave', () => {
+                    isMagnifying = false;
+                    magnifier.classList.remove('active');
+                });
+                wrap.addEventListener('mousemove', () => {
+                    if(!isMobile) targetImgRect = wrap.getBoundingClientRect(); // update rect on scroll/move
+                });
+            });
+
+            // 5. Comparison Row Hover
+            const compRows = document.querySelectorAll('.comp-row');
+            const compPreviewImg = document.querySelector('.comp-preview-img');
+            
+            compRows.forEach(row => {
+                row.addEventListener('mouseenter', () => {
+                    const imgSrc = row.getAttribute('data-img');
+                    if(imgSrc && compPreviewImg) {
+                        const fullSrc = window.location.origin + '/' + imgSrc;
+                        if(compPreviewImg.src.indexOf(imgSrc) === -1) {
+                            compPreviewImg.style.opacity = 0;
+                            setTimeout(() => {
+                                compPreviewImg.src = imgSrc;
+                                compPreviewImg.style.opacity = 1;
+                            }, 200);
+                        }
+                    }
+                });
+            });
+            
+            // 6. Subtle Parallax for specific images
+            const parallaxEls = document.querySelectorAll('.hero-slab-img');
+            document.addEventListener('mousemove', (e) => {
+                if(isMobile) return;
+                const pX = (e.clientX - window.innerWidth / 2) * 0.01;
+                const pY = (e.clientY - window.innerHeight / 2) * 0.01;
+                parallaxEls.forEach(el => {
+                    el.style.transform = `translate(${pX}px, ${pY}px) scale(1.05)`;
+                });
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const nav = document.querySelector('.nav');
+            if (hamburger && nav) {
+                hamburger.addEventListener('click', () => {
+                    hamburger.classList.toggle('active');
+                    nav.classList.toggle('active');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+
